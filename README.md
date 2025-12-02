@@ -1,16 +1,74 @@
-# React + Vite
+# Brewed Wins: Milwaukee Brewers Data Visualization Dashboard
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Brewed Wins is an interactive data visualization project analyzing the Milwaukee Brewers’ 2025 MLB season. It demonstrates front-end engineering skills, data storytelling, and the use of baseball analytics to communicate performance insights.
 
-Currently, two official plugins are available:
+The dashboard includes four primary visualization modules:
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+1. Season Snapshot
+   Overall record, division performance, run differential, and runs scored and allowed by month.
 
-## React Compiler
+2. Player Value (WAR Leaderboard)
+   Top contributors based on WAR, with an option to view total WAR, batting WAR, or pitching WAR.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+3. Lineup Efficiency
+   Relationship between offensive production (wRC+) and playing time (plate appearances).
 
-## Expanding the ESLint configuration
+4. Win Streak Explorer
+   A game-by-game breakdown of the team’s 14-game win streak, including run differential and opponent context.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+---
+
+## Purpose
+
+This project was created to:
+
+* Demonstrate competency in front-end development and component-based UI design
+* Apply visualization techniques to sports performance analysis
+* Present advanced baseball metrics (WAR, wRC+, run differential) in a digestible format
+* Build a compelling, interactive artifact suitable for a data visualization engineering portfolio
+
+---
+
+## Technology
+
+* React + Vite
+* Recharts for interactive visualizations
+* CSS for styling and layout
+* GitHub for version control
+* Planned deployment: Vercel
+
+---
+
+## Getting Started
+
+Clone the repository and start a local development environment:
+
+```
+git clone https://github.com/<your-username>/brewed-wins.git
+cd brewed-wins
+npm install
+npm run dev
+```
+
+Open the application at:
+
+```
+http://localhost:5173/
+```
+
+---
+
+## Future Improvements
+
+* Integration with a live MLB statistics API
+* Additional filtering and interaction features
+* Player detail pages and advanced stat breakdowns
+* Improved mobile responsiveness
+
+---
+
+## Author
+
+David Watkins
+University of Michigan
+Computer Engineering, Data Visualization and Sports Analytics focus
