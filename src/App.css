@@ -1,0 +1,217 @@
+/* src/App.css */
+
+:root {
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI",
+    sans-serif;
+  background-color: #050816;
+  color: #f5f7fa;
+}
+
+body {
+  margin: 0;
+}
+
+.app {
+  min-height: 100vh;
+  padding: 24px;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.app-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 16px;
+  gap: 16px;
+}
+
+.app-header h1 {
+  margin: 0;
+  font-size: 2rem;
+}
+
+.app-subtitle {
+  margin: 4px 0 0;
+  color: #c0c4d6;
+  font-size: 0.95rem;
+}
+
+.badge {
+  padding: 6px 12px;
+  border-radius: 999px;
+  font-size: 0.8rem;
+  border: 1px solid #2b3a67;
+  background: rgba(11, 27, 63, 0.8);
+}
+
+.nav-tabs {
+  display: inline-flex;
+  gap: 8px;
+  padding: 4px;
+  border-radius: 999px;
+  background: #0b1b3f;
+  margin-bottom: 20px;
+}
+
+.nav-tab {
+  border: none;
+  background: transparent;
+  color: #c0c4d6;
+  padding: 8px 14px;
+  border-radius: 999px;
+  cursor: pointer;
+  font-size: 0.85rem;
+}
+
+.nav-tab--active {
+  background: #1e3a8a;
+  color: #f5f7fa;
+}
+
+.app-main {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  margin-bottom: 24px;
+}
+
+.section-intro {
+  margin-top: 4px;
+  margin-bottom: 16px;
+  color: #c0c4d6;
+  font-size: 0.9rem;
+}
+
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 12px;
+  margin-bottom: 20px;
+}
+
+.stat-card {
+  background: #0b1020;
+  border-radius: 12px;
+  padding: 12px 14px;
+  border: 1px solid #1f2937;
+}
+
+.stat-label {
+  font-size: 0.8rem;
+  text-transform: uppercase;
+  letter-spacing: 0.07em;
+  color: #9ca3af;
+  margin-bottom: 4px;
+}
+
+.stat-value {
+  font-size: 1.4rem;
+  font-weight: 600;
+}
+
+.stat-sub {
+  margin-top: 2px;
+  font-size: 0.8rem;
+  color: #9ca3af;
+}
+
+.chart-card {
+  background: #050b18;
+  border-radius: 16px;
+  padding: 16px 18px;
+  border: 1px solid #1f2937;
+}
+
+.chart-card h3 {
+  margin-top: 0;
+  margin-bottom: 6px;
+  font-size: 1rem;
+}
+
+.chart-subtitle {
+  margin: 0 0 10px;
+  color: #9ca3af;
+  font-size: 0.8rem;
+}
+
+.chart-wrapper {
+  height: 280px;
+}
+
+.pill-toggle {
+  display: inline-flex;
+  gap: 4px;
+  margin-bottom: 12px;
+  background: #0b1b3f;
+  border-radius: 999px;
+  padding: 4px;
+}
+
+.pill {
+  border: none;
+  background: transparent;
+  color: #c0c4d6;
+  padding: 6px 10px;
+  border-radius: 999px;
+  cursor: pointer;
+  font-size: 0.8rem;
+}
+
+.pill--active {
+  background: #2563eb;
+  color: #f9fafb;
+}
+
+.legend-inline {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 0.8rem;
+  margin-top: 10px;
+  color: #c0c4d6;
+}
+
+.legend-dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 999px;
+  display: inline-block;
+  background: #6b7280;
+}
+
+.legend-dot--L {
+  background: #14b8a6;
+}
+
+.legend-dot--R {
+  background: #f97316;
+}
+
+.legend-dot--S {
+  background: #a855f7;
+}
+
+.app-footer {
+  font-size: 0.75rem;
+  color: #6b7280;
+  text-align: right;
+  border-top: 1px solid #1f2937;
+  padding-top: 8px;
+}
+
+/* Responsive tweaks */
+@media (max-width: 640px) {
+  .app {
+    padding: 12px;
+  }
+
+  .app-header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .chart-wrapper {
+    height: 240px;
+  }
+}
