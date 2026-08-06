@@ -70,3 +70,9 @@ npm run lint      # eslint
 - TypeScript, component tests (Vitest + RTL), CI on PR
 - Routing so each tab/season is a real shareable URL
 - Deploy (Vercel/Netlify — this is a static Vite app, one click)
+
+## Author
+
+David Watkins
+University of Michigan
+Computer Engineering, Data Visualization and Sports Analytics focus
